@@ -1,2 +1,2 @@
-# meu-primeiro-site
- Este é um site bem simples que fiz com html e css. É o meu primeiro site!
+# Meu Primeiro Site
+ Este é um site bem simples que fiz com html e css. É o meu primeiro site, pesquisei bastante coisas na internet para chegar nesse resultado. Sempre em busca de evolução...
