@@ -1,2 +1,2 @@
 # meu-primeiro-site
- Meu primeiro repositório
+ Este é um site bem simples que fiz com html e css. É o meu primeiro site!
