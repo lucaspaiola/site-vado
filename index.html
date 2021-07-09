@@ -2,78 +2,82 @@
 <html lang="pt-br">
 	<head>
 		<meta charset="utf-8">
-		<title>Vado Cantor e Compositor</title>
-		<link rel="stylesheet" type="text/css" href="bootstrap/css/bootstrap.min.css">
-		<link rel="stylesheet" type="text/css" href="css/style.css">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<meta name="description" content="Escute as melhores músicas do cantor e compositor Vado Victorio - Cordeirópolis-SP">
+		<meta name="keywords" content="vado victório, cantor, compositor, cordeirópolis">
+		<meta property="og:type" content="website"/>
+		<meta property="og:title" content="Vado Victório - Cantor e Compositor"/>
+		<meta property="og:description" content="Escute as melhores músicas do cantor e compositor Vado Victorio - Cordeirópolis-SP"/>
+		<meta property="og:url" content="http://vadovictorio.com.br"/>
+		<meta name="google-site-verification" content="GZSxGGtYHF_fTYCKgdVLKhKM4Snh5EUsuY_mWjYqihA" />
+
+		<title>Vado Victório - Cantor e Compositor</title>
 		<link rel="shortcut icon" href="img/violao.ico" type="image/x-icon">
-		<style>
-			h3 {
-				color: #c53030;
-				margin-top: 20px;
-			}
-			
-			.nome-musica {
-				color: #0e0d4a;
-			}
-		</style>
+
+		<link rel="stylesheet" type="text/css" href="css/style.css">
+		<link rel="stylesheet" type="text/css" href="css/reset.css">
+		<link rel="stylesheet" type="text/css" href="css/responsivo.css">
+		<!--<link rel="stylesheet" type="text/css" href="bootstrap/css/bootstrap.min.css">-->
 	</head>
-	
+
 	<body>
-		<nav class="menu">
-			<ul>
-				<li><a href="index.html" class="menu-principal" id="violao"><img src="img/icone-violao.png"></a></li>
-				<li><a href="biografia.html" class="menu-principal">Biografia</a></li>
-				<li><a href="musicas.html" class="menu-principal">Músicas</a></li>
-				<li><a href="fotos.html" class="menu-principal">Fotos</a></li>
-				<li><a href="#" class="menu-principal">Vídeos</a>
+		
+		<header class="cabecalho">
+			<div class="container">
+				<a class="logo grid-2" href="index.html">
+					<img class="icone-header" src="img/icone-violao.png" alt="Ícone de violão">
+				</a>
+				<nav class="menu grid-14">
 					<ul>
-						<li><a href="corcovado.html" class="sub-menu-videos">Corco & Vado</a></li>
-						<li><a href="vado-e-viola.html" class="sub-menu-videos">Vado e a Viola</a></li>
-						<li><a href="videoclipes.html" class="sub-menu-videos">Músicas Videoclipes</a></li>
-						<li><a href="lives-facebook.html" class="sub-menu-videos">Lives do Facebook</a></li>
+						<li><a href="biografia.html">Biografia</a></li>
+						<li><a href="musicas.html">Músicas</a></li>
+						<li><a href="fotos.html">Fotos</a></li>
+						<li><a href="videos.html">Vídeos</a></li>
 					</ul>
-				</li>
-			</ul>
-		</nav>
-		
-		<div class="home">
-			<h1>Home</h1>
+				</nav>
+			</div>
+		</header>
+
+		<div class="faixa home">
+			<div class="container">
+				<h1>Home</h1>
+			</div>
 		</div>
-		
-		<div class="container">
-			<div class="row">
-				<div class="col-lg-3 col-md-4 col-sm-4 barra-lateral">
-					<figure class="introducao">
-						<img src="img/foto-perfil.jpg" alt="Vado com violão" width="220px" height="240px">
+
+		<section class="conteudo">
+			<div class="container">
+				<div class="grid-4 barra-lateral">
+					<figure class="introducao foto-perfil">
+						<img src="img/foto-perfil.jpg" alt="Vado Victório com violão">
 						<figcaption>Vado cantor e compositor</figcaption>
 					</figure>
 					<p>Vado Victório é um cantor e compositor brasileiro, nascido no município de Cordeirópolis-SP no dia 24/04/1943. </p>
-					<figure class="introducao">
-						<figcaption>Acesse as redes sociais:</figcaption>
+					<p id="p-maior">Acesse as redes sociais:</p>
+					<figure class="introducao introducao-icone">
 						<a href="https://www.youtube.com/user/vadocompositor" target="_blank">
 							<img class="icone" src="img/youtube-inteiro.png" alt="ícone youtube">
 						</a>
 					</figure>
-					<figure class="introducao">
+					<figure class="introducao introducao-facebook">
 						<a href="https://www.facebook.com/profile.php?id=100009987850905" target="_blank">
 							<img class="icone" src="img/icone-facebook.png" alt="ícone facebook">
 						</a>
 					</figure>
-					<figure class="introducao">
+					<figure class="introducao introducao-facebook">
 						<a href="https://www.instagram.com/vado_victorio/?hl=pt-br" target="_blank">
 							<img src="img/icone-instagram.png" alt="icone instagram">
 						</a>
 					</figure>
 				</div>
-				<div class="col-lg-9 col-md-8 col-sm-8 texto-principal text-center">
+				<div class="grid-12 conteudo-principal">
 					<div class="destaques">
 						<h3>Vídeos em Destaque</h3>
-						<h4>Veja os últimos vídeos que estão em destaque aqui e no YouTube:</h4>
-						<iframe src="https://www.facebook.com/plugins/video.php?height=308&href=https%3A%2F%2Fwww.facebook.com%2F100009987850905%2Fvideos%2F1173162226360028%2F&show_text=false&width=560" width="560" height="308" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowFullScreen="true"></iframe>
+						<p>Veja os últimos vídeos que estão em destaque aqui e no YouTube:</p>
+						<iframe src="https://www.facebook.com/plugins/video.php?height=308&href=https%3A%2F%2Fwww.facebook.com%2F100009987850905%2Fvideos%2F1173162226360028%2F&show_text=false&width=560" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowFullScreen="true"></iframe>
 					</div>
 					<div class="destaques">
 						<h3>Fotos em destaque</h3>
-						<h4>Acompanhe as fotos que estão em destaque na nossa página principal:</h4>
+						<p>Acompanhe as fotos que estão em destaque na nossa página principal:</p>
 						<img class="fotos-destaques" style="height: 400px; width: 300px;" src="img/vado-e-padre.jpg" alt="Vado Victorio e Pe. Reginaldo Manzotti">
 						<img class="fotos-destaques" src="img/vado-e-elba.jpg" alt="Vado Victorio e Elba Ramalho">
 						<img class="fotos-destaques" src="img/vado-e-jp-e-daniel.jpg" alt="Vado Victorio e João Paulo e Daniel">
@@ -83,7 +87,7 @@
 					</div>
 					<div class="destaques">
 						<h3>Principais Músicas</h3>
-						<h4>Escute as principais músicas aqui e não deixe de curtir minha página no YouTube e Facebook:</h4>
+						<p>Escute as principais músicas aqui e não deixe de curtir minha página no YouTube e Facebook:</p>
 						<p class="nome-musica">Pe. Reginaldo Manzotti e Elba Ramalho - Compositor: Vado<br>Prece à Nossa Senhora:</p>
 						<audio preload="metadata" controls><source src="audio/prece-pe-e-elba.mp3" type="audio/mpeg"></audio>
 						<p class="nome-musica">Rumo Certo:</p>
@@ -93,15 +97,26 @@
 					</div>
 				</div>
 			</div>
-		</div>
-		
-		<footer class="text-center">
-			<hr>
-			<div class="rodape-principal">
-				<p>Acesse as redes socias: <a href="https://www.youtube.com/user/vadocompositor" target="_blank"><img src="img/youtube-inteiro.png" alt="ícone do youtube"></a><a href="https://www.facebook.com/profile.php?id=100009987850905" target="_blank"><img src="img/facebook-rodape.png" alt="ícone do facebook"></a><a href="https://www.instagram.com/vado_victorio/?hl=pt-br" target="_blank"><img src="img/instagram-rodape.png" alt="ícone do instagram"></a></p>
+		</section>
+
+		<footer class="rodape">
+			<div class="container">
+				<div class="grid-8 linha-lateral">
+					<p>Facebook: Vado Victorio</p>
+					<p>Instagram: Vado Victorio</p>
+					<p>YouTube: Osvaldo Victorio</p>
+				</div>
+				<div class="grid-8 rodape-redes">
+					<p>Acesse as redes socias:</p> 
+					<a href="https://www.youtube.com/user/vadocompositor" target="_blank"><img src="img/youtube-inteiro.png" alt="ícone do youtube"></a>
+					<a href="https://www.facebook.com/profile.php?id=100009987850905" target="_blank"><img src="img/facebook-rodape.png" alt="ícone do facebook"></a>
+					<a href="https://www.instagram.com/vado_victorio/?hl=pt-br" target="_blank"><img src="img/instagram-rodape.png" alt="ícone do instagram"></a>
+				</div>
 			</div>
-			<hr>
-			<p id="rodape-credito">Desenvolvido por Lucas Paiola</p>
+			<div class="rodape-preto">
+				<p><a href="https://www.linkedin.com/in/lucas-paiola-4143a6211/" target="_blank">Desenvolvido por Lucas Paiola</a></p>
+			</div>
 		</footer>
+
 	</body>
-</html>
+</html> 

@@ -1,0 +1,246 @@
+/* Estilo tablet index */
+@media only screen and (min-width: 980px) and (max-width: 1110px) {
+
+   .conteudo-principal {
+      border-style: none;
+      margin: 50px 0px 0px 130px;
+   }
+   
+   .barra-lateral {
+      width: 768px;
+   }
+   
+   .foto-perfil {
+      margin-left: 190px;
+   }
+   
+   .barra-lateral img {
+      margin-left: 0px;
+   }
+   
+   .barra-lateral p {
+      margin-left: 200px;
+      margin-right: 0px;
+      font-size: 20px;
+      padding-right: 10px;
+      padding-bottom: 25px;
+   }
+   
+   .barra-lateral figure {
+      display: inline;
+   }
+   
+   .introducao figcaption {
+      margin-left: 190px;
+   }
+   
+   .introducao-icone {
+      margin-left: 200px;
+   }
+   
+   }
+      
+   
+   /* Estilo para tablet */
+   @media only screen and (min-width: 788px) and (max-width: 979px) {
+   
+   /* Index */
+   
+   .conteudo-principal {
+      border-style: none;
+      margin: 50px 0px 0px 110px;
+   }
+   
+   .barra-lateral {
+      width: 768px;
+   }
+   
+   .foto-perfil {
+      margin-left: 50px;
+   }
+   
+   .barra-lateral img {
+      margin-left: -50px;
+   }
+   
+   .barra-lateral p {
+      margin-left: 90px;
+      margin-right: 40px;
+      font-size: 20px;
+      padding-right: 10px;
+      padding-bottom: 25px;
+   }
+   
+   #p-maior {
+      margin-left: 50px;
+   }
+   
+   .barra-lateral figure {
+      display: inline;
+   }
+   
+   .introducao figcaption {
+      margin-left: 0px;
+   }
+   
+   .introducao-icone {
+      margin-left: 100px;
+   }
+   
+   
+   /* Musicas */
+   
+   .lista-musicas audio {
+      width: 236px;
+   }
+   
+   /* Fotos */
+   
+   .grid-fotos-tablet img {
+      width: 90%;
+   }
+   
+   .figuras-fotos {
+      padding: 15px 0px 0px 0px;
+      margin-left: 0px;
+      width: 236px;
+      height: 315px;
+   }
+   
+   .fotos-maiores {
+      height: 380px;
+   }
+   
+   /* Videos */
+   
+   .videos iframe {
+      width: 364px;
+   }
+   
+   #livesfacebook iframe {
+      width: 200px;
+      height: 356px;
+   }
+   
+   }
+   
+   
+   /* Estilo para smarthone */
+   
+   @media only screen and (max-width: 787px) {
+   
+   /* Header */
+   
+   .cabecalho {
+      height: 260px;
+      position: relative;
+   }
+   
+   .icone-header {
+      padding-left: 110px;
+   }
+   
+   .menu ul {
+      padding-top: 0px;
+      padding-left: 10px;
+   }
+   
+   .menu ul li:nth-child(3) {
+      padding-right: 10px;
+   }
+   
+   .menu ul li {
+      padding: 10px 10px 10px 10px;
+   }
+   
+   .menu ul li a {
+      padding: 6px;
+      margin: 0 auto;
+      border: 3px solid black;
+      width: 120px;
+      display: block;
+   }
+   
+   .menu ul li a:hover {
+      color: white;
+      background-color: #ffd129;
+      transition: .2s;
+      border-color: white;
+   }
+   
+   /* Index */
+   
+   .conteudo-principal {
+      border-style: none;
+      margin-top: 60px;
+   }
+   
+   .foto-perfil {
+      margin-left: 135px;
+   }
+   
+   .barra-lateral p {
+      margin-left: 0px;
+      margin-right: 0px;
+      font-size: 18px;
+      padding-right: 10px;
+      padding-bottom: 25px;
+   }
+   
+   #p-maior {
+      margin-left: 20px;
+   }
+   
+   .introducao-icone, .introducao-facebook, .introducao-instagram {
+      margin-left: 130px;
+   }
+   
+   .destaques iframe {
+      margin-left: -10px;
+      height: 209px;
+      width: 320px;
+   }
+   
+   .fotos-destaques {
+      margin-left: 0px;
+   }
+   
+   
+   /* Fotos */
+   
+   .espaco-fotos {
+      margin: -20px 0px 0px 0px;
+   }
+   
+   /* Videos */
+   
+   .videos-html {
+      padding: 15px 0px 51px 0px;
+      height: 250px;
+   }
+   
+   #espaco-smartphone {
+      margin-top: -25px;
+   }
+   
+   .videos iframe {
+      width: 300px;
+   }
+   
+   /* Footer */
+   
+   .linha-lateral {
+      border-right: #ffd129;
+      border-bottom: 1px solid black;
+   }
+   
+   .linha-lateral p {
+      text-align: center;
+   }
+   
+   .rodape-redes {
+      padding-top: 0px;
+   }
+   
+   }
+   
