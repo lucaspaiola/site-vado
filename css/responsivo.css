@@ -6,31 +6,7 @@
       margin: 50px 0px 0px 130px;
    }
    
-   .barra-lateral {
-      width: 768px;
-   }
-   
    .foto-perfil {
-      margin-left: 190px;
-   }
-   
-   .barra-lateral img {
-      margin-left: 0px;
-   }
-   
-   .barra-lateral p {
-      margin-left: 200px;
-      margin-right: 0px;
-      font-size: 20px;
-      padding-right: 10px;
-      padding-bottom: 25px;
-   }
-   
-   .barra-lateral figure {
-      display: inline;
-   }
-   
-   .introducao figcaption {
       margin-left: 190px;
    }
    
@@ -38,11 +14,11 @@
       margin-left: 200px;
    }
    
-   }
+}
       
    
-   /* Estilo para tablet */
-   @media only screen and (min-width: 788px) and (max-width: 979px) {
+/* Estilo para tablet */
+@media only screen and (min-width: 788px) and (max-width: 979px) {
    
    /* Index */
    
@@ -51,27 +27,7 @@
       margin: 50px 0px 0px 110px;
    }
    
-   .barra-lateral {
-      width: 768px;
-   }
-   
    .foto-perfil {
-      margin-left: 50px;
-   }
-   
-   .barra-lateral img {
-      margin-left: -50px;
-   }
-   
-   .barra-lateral p {
-      margin-left: 90px;
-      margin-right: 40px;
-      font-size: 20px;
-      padding-right: 10px;
-      padding-bottom: 25px;
-   }
-   
-   #p-maior {
       margin-left: 50px;
    }
    
@@ -85,6 +41,11 @@
    
    .introducao-icone {
       margin-left: 100px;
+   }
+
+   .destaques iframe {
+      width: 238px;
+      height: 130px;
    }
    
    
@@ -122,12 +83,12 @@
       height: 356px;
    }
    
-   }
+}
    
    
-   /* Estilo para smarthone */
-   
-   @media only screen and (max-width: 787px) {
+/* Estilo para smarthone */
+
+@media only screen and (max-width: 787px) {
    
    /* Header */
    
@@ -179,26 +140,13 @@
       margin-left: 135px;
    }
    
-   .barra-lateral p {
-      margin-left: 0px;
-      margin-right: 0px;
-      font-size: 18px;
-      padding-right: 10px;
-      padding-bottom: 25px;
-   }
-   
-   #p-maior {
-      margin-left: 20px;
-   }
-   
    .introducao-icone, .introducao-facebook, .introducao-instagram {
       margin-left: 130px;
    }
    
    .destaques iframe {
-      margin-left: -10px;
-      height: 209px;
-      width: 320px;
+      width: 300px;
+      height: 165px;
    }
    
    .fotos-destaques {
@@ -242,5 +190,5 @@
       padding-top: 0px;
    }
    
-   }
+}
    

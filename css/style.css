@@ -39,6 +39,8 @@ h1 {
 
 h3 {
 	font-family: Garamond;
+	font-size: 28px;
+	text-align: center;
 }
 
 h4 {
@@ -139,13 +141,52 @@ h4 {
 	margin: 0 25px 0 0;
 }
 
-.conteudo {
-	width: 100%;
+.videos-destaques {
+	margin: 70px 0 0 0;
+	padding: 30px 0 50px 0;
+	background-color: rgba(247, 213, 71, 0.7);
 }
 
-.conteudo h3 {
-	color: #c53030;
-	margin-top: 20px;
+.videos-destaques h3 {
+	font-size: 28px;
+	margin: 0 0 45px 0;
+	font-weight: bold;
+	color: #b16c47;
+}
+
+.videos-destaques h3::after, .videos-destaques h3::before {
+	content: "";
+	display: block;
+	height: 3px;
+	width: 100px;
+	border-radius: 5px;
+	background: #b16c47;
+	margin: 6px auto;
+}
+
+.videos-destaques p {
+	color: #b16c47;
+}
+
+.button {
+	margin: 60px auto 20px auto;
+	text-align: center;
+}
+
+.button a {
+	background-color: #b16c47;
+	border-radius: 15px;
+	padding: 12px 20px 12px 20px;
+	color: white;
+	transition: 0.3s;
+}
+
+.button a:hover {
+	opacity: 0.9;
+}
+
+.destaques p {
+	margin: 0 0 20px 0;
 }
 
 .nome-musica {
@@ -167,18 +208,15 @@ h4 {
 }
 
 .destaques iframe {
-	width: 560px;
-	height: 308px;
-}
-
-.destaques p {
-	margin-top: 10px;
-	margin-bottom: 3px;
+	border-radius: 20px;
+	width: 300px;
+	height: 160px;
 }
 
 .destaques h3 {
-	font-size: 40px;
+	font-size: 28px;
 	font-family: Times New Roman, serif;
+	text-align: center;
 }
 
 .destaques audio {
