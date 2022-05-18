@@ -166,6 +166,7 @@ h4 {
 
 .videos-destaques p {
 	color: #b16c47;
+	font-weight: bold;
 }
 
 .button {
@@ -190,7 +191,7 @@ h4 {
 }
 
 .fotos-destaques {
-	padding: 30px 0 30px 0;
+	padding: 30px 0 50px 0;
 	margin: 0 auto;
 }
 
@@ -223,26 +224,54 @@ h4 {
 	height: auto;
 }
 
-.nome-musica {
-	color: #0e0d4a;
+.musicas-destaques h3 {
+	margin: 20px 0 40px 0;
+	color: #b16c47;
+	font-weight: bold;
+}
+
+.musicas-destaques h3::before {
+	content: "";
+	display: block;
+	width: 300px;
+	height: 4px;
+	margin: 0 0 -20px 40px;
+	border-style: dashed;
+	border-color: white;
+	border-width: 2px;
+	background: #b16c47;
+}
+
+.musicas-destaques h3::after {
+	content: "";
+	display: block;
+	width: 300px;
+	height: 4px;
+	margin: -15px 100px 0px 620px;
+	border-style: dashed;
+	border-color: white;
+	border-width: 2px;
+	background: #b16c47;
 }
 
 .fundo-musica-destaques {
 	width: 99%;
 	margin: 0 auto;
-	padding: 45px 0 45px 0;
+	padding: 20px 0 45px 0;
 	border-radius: 50px;
 	background-color: rgba(247, 213, 71, 0.5);
-}
-
-.conteudo-principal {
 	text-align: center;
-	margin-top: 30px;
 }
 
-.conteudo-principal p {
-	font-size: 20px;
-	padding-bottom: 10px;
+.fundo-musica-destaques p {
+	color: #b16c47;
+	margin: 20px 0 10px 10px;
+}
+
+.introducao-musica {
+	line-height: 30px;
+	font-weight: bold;
+	text-align: center;
 }
 
 .destaques {
@@ -531,19 +560,19 @@ footer img {
 	box-sizing: border-box;
  }
 
-.container {
+.container, .container-musicas {
 	width: 960px;
 	margin: 0 auto;
 	padding: 0px;
 	position: relative;
 }
 
-.container:after, .container:before {
+.container:after, .container:before, .container-musicas:after, .container-musicas:before {
 	content: " ";
 	display: table;
 }
 
-.container:after {
+.container:after, .container-musicas:after {
 	clear: both;
 }
 
@@ -573,7 +602,7 @@ footer img {
 
 @media only screen and (min-width: 788px) and (max-width: 979px) {
 
-.container {
+.container, .container-musicas {
 	width: 768px;
 }
 
@@ -602,6 +631,10 @@ footer img {
 
 .container {
 	width: 300px;
+}
+
+.container-musicas {
+	width: 330px;
 }
 
 .grid-1, .grid-2, .grid-3, .grid-4, .grid-5, .grid-6, .grid-7, .grid-8, .grid-9, .grid-10, .grid-11, .grid-12, .grid-13, .grid-14, .grid-15, .grid-16, .grid-1-3 {

@@ -52,6 +52,16 @@
       max-width: 220px;
       max-height: 210px;
    }
+
+   .musicas-destaques h3::before {
+      margin: 0 0 -20px 0;
+      width: 250px; 
+   } 
+   
+   .musicas-destaques h3::after {
+      margin: -15px 100px 0px 520px;
+      width: 250px;
+   }
    
    /* Musicas */
    
@@ -156,8 +166,22 @@
    .fotos-destaques {
       margin-left: 0px;
    }
+
+   .musicas-destaques h3::before, .musicas-destaques h3::after {
+      height: 3px;
+      width: 100px;
+      border-radius: 5px;
+      border-style: solid;
+      border-width: 0;
+      border-color: #b16c47;
+      background: #b16c47;
+      margin: 6px auto;
+   }
    
-   
+   .container-musica {
+      width: 250px;
+   }
+
    /* Fotos */
    
    .espaco-fotos {
