@@ -47,7 +47,11 @@
       width: 238px;
       height: 130px;
    }
-   
+
+   .fotos-responsivas ul li img {
+      max-width: 220px;
+      max-height: 210px;
+   }
    
    /* Musicas */
    
@@ -148,7 +152,7 @@
       width: 300px;
       height: 165px;
    }
-   
+
    .fotos-destaques {
       margin-left: 0px;
    }
