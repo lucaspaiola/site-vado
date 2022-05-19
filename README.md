@@ -1,2 +1,2 @@
 # Meu Primeiro Site
- Este é um site bem simples que fiz com html e css e inicialmente alguns itens com bootstrap. É o meu primeiro site, pesquisei bastante coisas na internet para chegar nesse resultado. Sempre em busca de evolução...
+ Este é um site bem simples que fiz com html e css (e um pouco de javascript) que fiz para memorizar alguns conceitos sobre a criação e estilização de sites :)
