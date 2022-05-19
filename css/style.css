@@ -141,6 +141,8 @@ h4 {
 	margin: 0 25px 0 0;
 }
 
+/* Introducao - Videos */
+
 .videos-destaques {
 	margin: 70px 0 0 0;
 	padding: 30px 0 50px 0;
@@ -190,6 +192,8 @@ h4 {
 	margin: 0 0 20px 0;
 }
 
+/* Introducao - Fotos */
+
 .fotos-destaques {
 	padding: 30px 0 50px 0;
 	margin: 0 auto;
@@ -223,6 +227,12 @@ h4 {
 	width: auto;
 	height: auto;
 }
+
+.fotos-destaques {
+	margin: 8px;
+}
+
+/* Introducao - Musicas */
 
 .musicas-destaques h3 {
 	margin: 20px 0 40px 0;
@@ -294,20 +304,23 @@ h4 {
 	margin-bottom: 5px;
 }
 
-.fotos-destaques {
-	margin: 8px;
-}
-
 /* Biografia */
 
 .biografia-html {
+	background: url(../img/biografia-banner.jpg) no-repeat;
+	background-size: cover;
 	background-color: #bf6e12;
+}
+
+.biografia-html h1 {
+	color: black;
+	font-weight: 500;
 }
 
 .autobiografia p {
 	font-family: Times New Roman, serif;
-	margin-left: 50px;
-	margin-right: 50px;
+	margin-left: 30px;
+	margin-right: 30px;
 	margin-bottom: 25px;
 	text-indent: 5ch;
 	text-align: justify;
@@ -328,7 +341,12 @@ h4 {
 /* Músicas */
 
 .musicas-html  {
-	background-color: #039634;
+	background: url(../img/musicas-banner-3.jpg) center no-repeat;
+	background-size: cover;
+}
+
+.musicas-html h1 {
+	color: black;
 }
 
 .lista-musicas audio {
@@ -345,6 +363,16 @@ h4 {
 }
 
 /* Fotos */
+
+.fotos-html {
+	background: url(../img/fotos-banner-5.jpg) center no-repeat;
+	background-size: cover;
+	background-color: #bf6e12;
+}
+
+.fotos-html h1 {
+	color: black;
+}
 
 .fotos-corcovado {
 	margin-bottom: 30px;
