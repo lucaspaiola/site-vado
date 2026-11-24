@@ -3,44 +3,49 @@
 	<head>
 		<meta charset="utf-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1">
-		<meta name="description" content="Escute as melhores músicas do cantor e compositor Vado Victorio - Cordeirópolis-SP">
+		<meta name="description" content="Escute as melhores músicas do cantor e compositor Vado Victório - Cordeirópolis-SP">
 		<meta name="keywords" content="vado victório, cantor, compositor, cordeirópolis">
-		<meta property="og:type" content="website"/>
-		<meta property="og:title" content="Vado Victório - Cantor e Compositor"/>
-		<meta property="og:description" content="Escute as melhores músicas do cantor e compositor Vado Victorio - Cordeirópolis-SP"/>
-		<meta property="og:url" content="http://vadovictorio.com.br"/>
-		<meta name="google-site-verification" content="GZSxGGtYHF_fTYCKgdVLKhKM4Snh5EUsuY_mWjYqihA" />
+		<meta name="theme-color" content="#ffd129">
+		<meta property="og:type" content="website">
+		<meta property="og:title" content="Vado Victório - Cantor e Compositor">
+		<meta property="og:description" content="Escute as melhores músicas do cantor e compositor Vado Victório - Cordeirópolis-SP">
+		<meta property="og:url" content="https://www.vadovictorio.com.br/">
+		<meta property="og:image" content="https://www.vadovictorio.com.br/img/foto-perfil.jpg">
+		<meta name="google-site-verification" content="GZSxGGtYHF_fTYCKgdVLKhKM4Snh5EUsuY_mWjYqihA">
 
 		<title>Vado Victório - Cantor e Compositor</title>
-		<link rel="shortcut icon" href="img/violao.ico" type="image/x-icon">
-		
-		<link rel="canonical" href="https://www.vadovictorio.com.br/" />
+		<link rel="icon" href="img/violao.ico" type="image/x-icon">
+		<link rel="canonical" href="https://www.vadovictorio.com.br/">
 
-		<link rel="stylesheet" type="text/css" href="css/style.css">
-		<link rel="stylesheet" type="text/css" href="css/reset.css">
-		<link rel="stylesheet" type="text/css" href="css/responsivo.css">
+		<!-- Global site tag (gtag.js) - Google Analytics -->
+		<script async src="https://www.googletagmanager.com/gtag/js?id=G-MQSLFZNJLT"></script>
+		<script>
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+
+			gtag('config', 'G-MQSLFZNJLT');
+		</script>
+
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800&family=Playfair+Display:wght@700&display=swap">
+		<link rel="stylesheet" href="css/style.css?v=3">
 
 		<script>document.documentElement.classList.add("js");</script>
-		
-		<!-- Global site tag (gtag.js) - Google Analytics -->
-        <script async src="https://www.googletagmanager.com/gtag/js?id=G-MQSLFZNJLT"></script>
-        <script>
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
-        
-          gtag('config', 'G-MQSLFZNJLT');
-        </script>
 	</head>
 
 	<body>
-		
+		<a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
+
 		<header class="cabecalho">
 			<div class="container">
-				<a class="logo grid-2" href="index.html">
-					<img class="icone-header" src="img/icone-violao.png" alt="Ícone de violão">
+				<a class="logo" href="index.html">
+					<img src="img/icone-violao.png" alt="" width="48" height="48">
+					Vado Victório
 				</a>
-				<nav class="menu grid-14">
+				<button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><span></span></button>
+				<nav class="menu" id="menu" aria-label="Menu principal">
 					<ul>
 						<li><a href="biografia.html">Biografia</a></li>
 						<li><a href="musicas.html">Músicas</a></li>
@@ -51,140 +56,133 @@
 			</div>
 		</header>
 
-		<div class="faixa home">
-			<div class="container">
-				<h1>Home</h1>
-			</div>
-		</div>
+		<main id="conteudo">
+			<section class="faixa hero">
+				<div>
+					<h1>Vado Victório</h1>
+					<p class="subtitulo">Cantor, compositor e radialista de Cordeirópolis-SP</p>
+					<div class="botoes">
+						<a class="botao botao-amarelo" href="musicas.html">Ouvir as músicas</a>
+						<a class="botao botao-contorno" href="biografia.html">Conhecer a história</a>
+					</div>
+				</div>
+			</section>
 
-		<section class="introducao-vado">
-			<div class="container">
-				<h2>Vado cantor e compositor</h2>
-				<div class="grid-6">
-					<figure>
-						<img src="img/foto-perfil-240.jpg" alt="Vado Victório com violão">
+			<section class="secao">
+				<div class="container sobre">
+					<figure class="sobre-foto">
+						<img src="img/foto-perfil-240.jpg" alt="Vado Victório tocando violão" width="220" height="240">
 					</figure>
+					<div>
+						<h2>Uma vida dedicada à música sertaneja</h2>
+						<p>Vado Victório nasceu em <strong>Cordeirópolis-SP</strong> no dia 24/04/1943 e conquista o público com seu carisma e talento musical. Seu maior sucesso é a música <strong>“Prece à Nossa Senhora”</strong>, gravada pelo Padre Reginaldo Manzotti e Elba Ramalho e lançada pela gravadora Som Livre.</p>
+						<div class="numeros">
+							<div><strong>600+</strong><span>músicas inéditas inscritas</span></div>
+							<div><strong>100+</strong><span>obras gravadas por artistas</span></div>
+						</div>
+						<div class="botoes">
+							<a class="botao" href="biografia.html">Ler a biografia</a>
+						</div>
+						<div class="redes">
+					<a href="https://www.youtube.com/user/vadocompositor" target="_blank" rel="noopener" aria-label="YouTube do Vado Victório"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg></a>
+					<a href="https://www.facebook.com/profile.php?id=100009987850905" target="_blank" rel="noopener" aria-label="Facebook do Vado Victório"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.3v3.2h2.8V22h3.4z"/></svg></a>
+					<a href="https://www.instagram.com/vado_victorio/?hl=pt-br" target="_blank" rel="noopener" aria-label="Instagram do Vado Victório"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg></a>
+					<a href="https://open.spotify.com/artist/3TgPMbCnJWYX07tduMg6I8" target="_blank" rel="noopener" aria-label="Spotify do Vado Victório"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M6.8 9.6c3.6-1.1 7.6-.7 10.6 1"/><path d="M7.4 12.9c3-.8 6.1-.4 8.6.9"/><path d="M8 16c2.3-.6 4.6-.3 6.6.8"/></svg></a>
 				</div>
-				<div class="grid-9 descricao-vado">
-					<p>Vado Victório é um cantor e compositor brasileiro, nascido no município de <b>Cordeirópolis-SP</b> no dia 24/04/1943. Com mais de <b>600 músicas</b> inéditas inscritas e mais de <b>100 obras</b> já gravadas com vários artistas, o cantor Vado faz grande sucesso com seu carisma e talento musical. Seu maior <b>sucesso</b> é a música <b>“Prece à Nossa Senhora”</b>, gravada pelo Padre Reginaldo Manzotti e Elba Ramalho, que foi lançada pela gravadora Som Livre.</p>
-					<div class="redes-sociais-introducao">
-						<p><b>Acesse as redes sociais:</b></p>
-						<a href="https://www.youtube.com/user/vadocompositor" target="_blank">
-							<img class="icone" src="img/youtube-inteiro.png" alt="ícone youtube">
-						</a>
-						<a href="https://www.facebook.com/profile.php?id=100009987850905" target="_blank">
-							<img class="icone" src="img/icone-facebook.png" alt="ícone facebook">
-						</a>
-						<a href="https://www.instagram.com/vado_victorio/?hl=pt-br" target="_blank">
-							<img src="img/icone-instagram.png" alt="icone instagram">
-						</a>
 					</div>
 				</div>
-			</div>
-		</section>
+			</section>
 
-		<section class="videos-destaques">
-			<div class="container destaques">
-				<h3>Vídeos em Destaque</h3>
-				<p>Veja os últimos vídeos que estão em destaque aqui e no YouTube:</p>
-				<div class="grid-1-3">
-					<iframe src="https://www.facebook.com/plugins/video.php?height=308&href=https%3A%2F%2Fwww.facebook.com%2F100009987850905%2Fvideos%2F1173162226360028%2F&show_text=false&width=560" style="border:none;overflow:hidden" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowFullScreen></iframe>
-				</div>
-				<div class="grid-1-3">
-					<iframe width="560" height="315" src="https://www.youtube.com/embed/063P8Bc_jBM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-				</div>
-				<div class="grid-1-3">
-					<iframe width="560" height="315" src="https://www.youtube.com/embed/2kOV3HBJu9I" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-				</div>
-			</div>
-			<div class="button">
-				<a href="https://www.youtube.com/channel/UC1Yhr0WlnFFAVvq25iweRdA" target="_blank">Ver mais</a>
-			</div>
-		</section>
-
-		<section class="fotos-destaques">
-			<div class="container destaques">
-				<h3>Fotos em destaque</h3>
-				<p>Acompanhe as fotos que estão em destaque na nossa página principal:</p>
-				<div class="container fotos-responsivas" data-slide="fts">
-					<ul>
-						<li class="grid-1-3"><img src="img/vado-e-pe-limeirao.jpg" alt="Vado Victorio e Pe. Reginaldo Manzotti"></li>
-						<li class="grid-1-3"><img src="img/radio-indi-fm.jpg" alt="Vado Victorio na rádio Indi FM"></li>
-						<li class="grid-1-3"><img src="img/vado-e-jp-e-daniel.jpg" alt="Vado Victorio e João Paulo e Daniel"></li>
-					</ul>
-					<ul>
-						<li class="grid-1-3"><img src="img/radio-indi-fm.jpg" alt="Vado Victorio na rádio Indi FM"></li>
-						<li class="grid-1-3"><img src="img/vado-e-jp-e-daniel.jpg" alt="Vado Victorio e João Paulo e Daniel"></li>
-						<li class="grid-1-3"><img src="img/vado-e-cd-padre.jpg" alt="Vado Victorio com o CD do Padre Reginaldo Manzotti"></li>
-					</ul>
-					<ul>
-						<li class="grid-1-3"><img src="img/vado-e-jp-e-daniel.jpg" alt="Vado Victorio e João Paulo e Daniel"></li>
-						<li class="grid-1-3"><img src="img/vado-e-cd-padre.jpg" alt="Vado Victorio com o CD do Padre Reginaldo Manzotti"></li>
-						<li class="grid-1-3"><img src="img/vado-e-sula.jpg" alt="Vado Victorio e cantora Sula Mazurega"></li>
-					</ul>
-					<ul>
-						<li class="grid-1-3"><img src="img/vado-e-cd-padre.jpg" alt="Vado Victorio com o CD do Padre Reginaldo Manzotti"></li>
-						<li class="grid-1-3"><img src="img/vado-e-sula.jpg" alt="Vado Victorio e cantora Sula Mazurega"></li>
-						<li class="grid-1-3"><img src="img/vado-e-pe-limeirao.jpg" alt="Vado Victorio e Pe. Reginaldo Manzotti"></li>
-					</ul>
-					<ul>
-						<li class="grid-1-3"><img src="img/vado-e-sula.jpg" alt="Vado Victorio e cantora Sula Mazurega"></li>
-						<li class="grid-1-3"><img src="img/vado-e-pe-limeirao.jpg" alt="Vado Victorio e Pe. Reginaldo Manzotti"></li>
-						<li class="grid-1-3"><img src="img/radio-indi-fm.jpg" alt="Vado Victorio na rádio Indi FM"></li>
-					</ul>
-				</div>
-			</div>
-		</section>
-
-		<section class="musicas-destaques destaques container-musicas">
-			<h3>Principais Músicas</h3>
-			<div class="fundo-musica-destaques">
-				<p class="introducao-musica">Escute as principais músicas aqui e não deixe de curtir minha página no YouTube e Facebook:</p>
+			<section class="secao secao-destaque">
 				<div class="container">
-					<div class="grid-8">
-						<p>Prece à Nossa Senhora:</p>
-						<audio preload="metadata" controls><source src="audio/prece-pe-e-elba.mp3" type="audio/mpeg"></audio>
-					</div>
-					<div class="grid-8">
-						<p>Rumo Certo:</p>
-						<audio preload="metadata" controls><source src="audio/rumo-certo.mp3" type="audio/mpeg"></audio>
-					</div>
+					<h2 class="titulo-secao">Principais músicas</h2>
+					<p class="texto-secao">Escute as principais músicas aqui e não deixe de curtir a página no YouTube e no Facebook.</p>
+					<ul class="grade musicas musicas-destaque">
+				<li class="musica">
+					<h3>Prece à Nossa Senhora
+						<span class="musica-interprete">Padre Reginaldo Manzotti e Elba Ramalho</span></h3>
+					<audio preload="none" controls src="audio/prece-pe-e-elba.mp3"></audio>
+				</li>
+				<li class="musica">
+					<h3>Rumo Certo</h3>
+					<audio preload="none" controls src="audio/rumo-certo.mp3"></audio>
+				</li>
+				<li class="musica">
+					<h3>Trem Bom
+						<span class="musica-interprete">Nilton e Roberto</span></h3>
+					<audio preload="none" controls src="audio/trem-bom-nilton-e-roberto.mp3"></audio>
+				</li>
+				<li class="musica">
+					<h3>Carinho de Mulher</h3>
+					<audio preload="none" controls src="audio/carinho-de-mulher.mp3"></audio>
+				</li>
+					</ul>
+					<div class="centro"><a class="botao" href="musicas.html">Ver todas as músicas</a></div>
 				</div>
+			</section>
+
+			<section class="secao">
 				<div class="container">
-					<div class="grid-8">
-						<p>Trem Bom:</p>
-						<audio preload="metadata" controls><source src="audio/trem-bom-nilton-e-roberto.mp3" type="audio/mpeg"></audio>
-					</div>
-					<div class="grid-8">
-						<p>Carinho de Mulher:</p>
-						<audio preload="metadata" controls><source src="audio/carinho-de-mulher.mp3" type="audio/mp3"></audio>
-					</div>
+					<h2 class="titulo-secao">Últimos vídeos</h2>
+					<p class="texto-secao">Os vídeos mais recentes do canal do Vado no YouTube, sempre atualizados.</p>
+					<div class="video video-principal"><iframe src="https://www.youtube.com/embed/videoseries?list=UULF1Yhr0WlnFFAVvq25iweRdA" referrerpolicy="strict-origin-when-cross-origin" title="Últimos vídeos do canal do Vado Victório" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+					<div class="centro"><a class="botao" href="https://www.youtube.com/channel/UC1Yhr0WlnFFAVvq25iweRdA" target="_blank" rel="noopener">Ver mais no YouTube</a></div>
 				</div>
-			</div>
-			
-		</section>
+			</section>
+
+			<section class="secao secao-destaque">
+				<div class="container">
+					<h2 class="titulo-secao">Fotos em destaque</h2>
+					<p class="texto-secao">Alguns momentos marcantes da carreira do Vado.</p>
+					<div class="grade galeria">
+				<figure class="foto">
+					<img src="img/vado-e-pe-limeirao.jpg" alt="Com o Padre Reginaldo Manzotti no Limeirão" loading="lazy">
+					<figcaption>Com o Padre Reginaldo Manzotti no Limeirão</figcaption>
+				</figure>
+				<figure class="foto">
+					<img src="img/vado-e-elba.jpg" alt="Vado e Elba Ramalho" loading="lazy">
+					<figcaption>Vado e Elba Ramalho</figcaption>
+				</figure>
+				<figure class="foto">
+					<img src="img/radio-indi-fm.jpg" alt="Na Rádio Indi FM" loading="lazy">
+					<figcaption>Na Rádio Indi FM</figcaption>
+				</figure>
+				<figure class="foto">
+					<img src="img/vado-e-jp-e-daniel.jpg" alt="Vado e João Paulo e Daniel" loading="lazy">
+					<figcaption>Vado e João Paulo e Daniel</figcaption>
+				</figure>
+				<figure class="foto">
+					<img src="img/vado-e-cd-padre.jpg" alt="Com o CD do Padre Reginaldo Manzotti" loading="lazy">
+					<figcaption>Com o CD do Padre Reginaldo Manzotti</figcaption>
+				</figure>
+				<figure class="foto">
+					<img src="img/vado-e-sula.jpg" alt="Vado e Sula Mazurega" loading="lazy">
+					<figcaption>Vado e Sula Mazurega</figcaption>
+				</figure>
+					</div>
+					<div class="centro"><a class="botao" href="fotos.html">Ver todas as fotos</a></div>
+				</div>
+			</section>
+		</main>
 
 		<footer class="rodape">
-			<div class="container">
-				<div class="grid-8 linha-lateral">
-					<p>Facebook: Vado Victorio</p>
-					<p>Instagram: Vado Victorio</p>
-					<p>YouTube: Osvaldo Victorio</p>
+			<div class="container rodape-conteudo">
+				<div>
+					<a class="logo" href="index.html">
+						<img src="img/icone-violao.png" alt="" width="48" height="48">
+						Vado Victório
+					</a>
+					<p>Cantor e compositor · Cordeirópolis-SP</p>
 				</div>
-				<div class="grid-8 rodape-redes">
-					<p>Acesse as redes socias:</p> 
-					<a href="https://www.youtube.com/user/vadocompositor" target="_blank"><img src="img/youtube-inteiro.png" alt="ícone do youtube"></a>
-					<a href="https://www.facebook.com/profile.php?id=100009987850905" target="_blank"><img src="img/facebook-rodape.png" alt="ícone do facebook"></a>
-					<a href="https://www.instagram.com/vado_victorio/?hl=pt-br" target="_blank"><img src="img/instagram-rodape.png" alt="ícone do instagram"></a>
+				<div class="redes">
+					<a href="https://www.youtube.com/user/vadocompositor" target="_blank" rel="noopener" aria-label="YouTube do Vado Victório"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg></a>
+					<a href="https://www.facebook.com/profile.php?id=100009987850905" target="_blank" rel="noopener" aria-label="Facebook do Vado Victório"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.3v3.2h2.8V22h3.4z"/></svg></a>
+					<a href="https://www.instagram.com/vado_victorio/?hl=pt-br" target="_blank" rel="noopener" aria-label="Instagram do Vado Victório"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg></a>
+					<a href="https://open.spotify.com/artist/3TgPMbCnJWYX07tduMg6I8" target="_blank" rel="noopener" aria-label="Spotify do Vado Victório"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M6.8 9.6c3.6-1.1 7.6-.7 10.6 1"/><path d="M7.4 12.9c3-.8 6.1-.4 8.6.9"/><path d="M8 16c2.3-.6 4.6-.3 6.6.8"/></svg></a>
 				</div>
-			</div>
-			<div class="rodape-preto">
-				<p><a href="https://www.linkedin.com/in/lucas-paiola-4143a6211/" target="_blank">Desenvolvido por Lucas Paiola</a></p>
 			</div>
 		</footer>
 
-		<script src="./js/simple-slide.js"></script>
-   	<script src="./js/script.js"></script>
-
+		<script src="js/script.js?v=3"></script>
 	</body>
-</html> 
+</html>
